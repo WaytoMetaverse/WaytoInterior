@@ -4,7 +4,7 @@ status: backlog
 created: 2025-09-19T10:25:27Z
 progress: 0%
 prd: .claude/prds/archicad-for-interior-design-mall.md
-github: [Will be updated when synced to GitHub]
+github: https://github.com//issues/1
 ---
 
 # Epic: archicad-for-interior-design-mall
@@ -217,18 +217,17 @@ High-level task categories that will be created:
 - Payment processing and commerce workflow reliability
 
 ## Tasks Created
-- [ ] 001.md - Core UE5 Framework Setup (parallel: true)
-- [ ] 002.md - Layer-Based Design System (parallel: false)
-- [ ] 003.md - Product Catalog Integration (parallel: true)
-- [ ] 004.md - 3D Asset Management (parallel: true)
-- [ ] 005.md - Commerce System (parallel: true)
-- [ ] 006.md - Automated Documentation Engine (parallel: true)
-- [ ] 007.md - Multi-Persona UI System (parallel: false)
-- [ ] 008.md - Export/Import Pipeline (parallel: true)
-- [ ] 009.md - Performance Optimization (parallel: false)
-- [ ] 010.md - Testing & Quality Assurance (parallel: false)
+- [ ] #10 -  (parallel: )
+- [ ] #11 - 3D Asset Management (parallel: true)
+- [ ] #2 - Commerce System (parallel: true)
+- [ ] #3 - Automated Documentation Engine (parallel: true)
+- [ ] #4 - Core UE5 Framework Setup (parallel: true)
+- [ ] #5 - Multi-Persona UI System (parallel: false)
+- [ ] #6 -  (parallel: )
+- [ ] #7 - Layer-Based Design System (parallel: false)
+- [ ] #8 -  (parallel: )
+- [ ] #9 - Product Catalog Integration (parallel: true)
 
 Total tasks: 10
-Parallel tasks: 6
-Sequential tasks: 4
-Estimated total effort: 392 hours
+Parallel tasks: 5
+Sequential tasks: 5
